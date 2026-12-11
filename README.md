@@ -51,26 +51,27 @@ Sol is an evolving project, with development planned across several stages.
 
 ## Project Structure
 The repository uses a modular structure to separate language processing, model architecture, and training components.
+```text
 sol-ai/
 ├── model/
 │   ├── embeddings.py
-│   ├── language_model.py
-│   ├── multi_head_attention.py
 │   ├── positional_embeddings.py
 │   ├── self_attention.py
-│   ├── sol_model.py
-│   └── transformer_block.py
+│   ├── multi_head_attention.py
+│   ├── transformer_block.py
+│   ├── language_model.py
+│   └── sol_model.py
 ├── tokenizer/
 │   ├── __init__.py
-│   ├── simple_tokenizer.py
-│   └── tokenizer.py
+│   ├── tokenizer.py
+│   └── simple_tokenizer.py
 ├── training/
 │   ├── __init__.py
 │   └── dataset.py
-├── .gitignore
 ├── README.md
-├── data.txt
-└── requirements.txt
+├── requirements.txt
+└── .gitignore
+```
 
 ## Project Philosophy
 Sol is built around the idea that understanding artificial intelligence requires more than knowing how to use existing models.
